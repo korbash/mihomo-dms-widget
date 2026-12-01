@@ -9,7 +9,7 @@
   "component": "./MihomoVpnWidget.qml",
   "settings": "./MihomoVpnSettings.qml?v=1.4.0",
   "icon": "shield",
-  "requires_dms": ">=1.5.0",
+  "requires_dms": ">=2.0.0",
   "dependencies": ["mihomo", "curl", "jq"],
   "permissions": ["process", "network", "settings_read", "settings_write"]
 }
