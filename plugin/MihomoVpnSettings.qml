@@ -4,6 +4,7 @@ import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
 import "UiText.js" as UiText
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -163,7 +164,7 @@ PluginSettings {
             font.pixelSize: Theme.fontSizeSmall
             elide: Text.ElideRight
         }
-        DankActionButton {
+        DActionButton {
             id: groupsRefreshButton
             anchors.right: parent.right
             anchors.verticalCenter: parent.verticalCenter
@@ -240,7 +241,7 @@ PluginSettings {
                         ColorAnimation { duration: Theme.shortDuration }
                     }
 
-                    DankIcon {
+                    DIcon {
                         id: selectionIcon
                         anchors.left: parent.left
                         anchors.leftMargin: Theme.spacingM
@@ -268,7 +269,7 @@ PluginSettings {
                         color: Theme.surfaceVariantText
                         font.pixelSize: Theme.fontSizeSmall
                     }
-                    DankIcon {
+                    DIcon {
                         id: dragHandle
                         anchors.right: parent.right
                         anchors.rightMargin: Theme.spacingM

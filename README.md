@@ -40,7 +40,7 @@ occasionally be interpreted as an outside click and dismiss the popout.
 ### Runtime
 
 - [DankMaterialShell (DMS)](https://github.com/AvengeMedia/DankMaterialShell)
-  1.5.0 or newer. DMS provides the Quickshell and Qt 6 runtime used by the
+  2.0.0 or newer. DMS provides the Quickshell and Qt 6 runtime used by the
   widget.
 - A running [Mihomo](https://github.com/MetaCubeX/mihomo/tree/Alpha) instance.
 - Mihomo's

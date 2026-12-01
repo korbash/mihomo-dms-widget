@@ -252,9 +252,9 @@ ShellRoot {
                 "current server does not use the secondary accent container");
             assertTrue(other.color.a === 0, "inactive server has a persistent highlight");
             longList = findLongList(popup);
-            assertTrue(longList !== null, "long DankListView was not instantiated");
-            assertTrue(longList.interactive === true, "long DankListView is not interactive");
-            assertTrue(longList.contentHeight > longList.height, "long DankListView has no scroll range");
+            assertTrue(longList !== null, "long DListView was not instantiated");
+            assertTrue(longList.interactive === true, "long DListView is not interactive");
+            assertTrue(longList.contentHeight > longList.height, "long DListView has no scroll range");
             longList.contentY = 120;
             widget.applyGroupStates(JSON.parse(JSON.stringify(widget.groupStates)));
             Qt.callLater(finishScrollTest);

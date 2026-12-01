@@ -6,6 +6,7 @@ import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
 import "UiText.js" as UiText
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -392,7 +393,7 @@ PluginComponent {
     horizontalBarPill: Component {
         Row {
             spacing: Theme.spacingXS
-            DankIcon {
+            DIcon {
                 name: root.indicatorError ? "error" : (root.active ? "shield" : "shield_off")
                 color: root.indicatorError ? Theme.error : (root.active ? Theme.primary : Theme.surfaceVariantText)
                 size: Theme.iconSize - 6
@@ -410,7 +411,7 @@ PluginComponent {
     verticalBarPill: Component {
         Column {
             spacing: Theme.spacingXS
-            DankIcon {
+            DIcon {
                 name: root.indicatorError ? "error" : (root.active ? "shield" : "shield_off")
                 color: root.indicatorError ? Theme.error : (root.active ? Theme.primary : Theme.surfaceVariantText)
                 size: Theme.iconSize - 6
@@ -457,7 +458,7 @@ PluginComponent {
             headerActions: Component {
                 Row {
                     spacing: Theme.spacingXS
-                    DankToggle {
+                    DToggle {
                         id: vpnSwitch
                         objectName: "vpnModeSwitch"
                         anchors.verticalCenter: parent.verticalCenter
@@ -475,7 +476,7 @@ PluginComponent {
                         width: Theme.spacingXS
                         height: 1
                     }
-                    DankActionButton {
+                    DActionButton {
                         objectName: "subscriptionUpdateButton"
                         visible: root.canUpdateSubscriptions
                         buttonSize: 32
@@ -487,7 +488,7 @@ PluginComponent {
                         tooltipText: root.subscriptionTooltip
                         onClicked: root.updateSubscription()
                     }
-                    DankActionButton {
+                    DActionButton {
                         objectName: "latencyCheckButton"
                         buttonSize: 32
                         iconSize: 18
@@ -497,7 +498,7 @@ PluginComponent {
                         tooltipText: "Check all nodes"
                         onClicked: root.pingAll()
                     }
-                    DankActionButton {
+                    DActionButton {
                         buttonSize: 32
                         iconSize: 18
                         iconName: "open_in_new"
@@ -511,8 +512,8 @@ PluginComponent {
 
             // Cap the whole group area to the screen. While it fits, this outer
             // viewport stays inert and wheel/touchpad input goes directly to a
-            // bounded DankListView inside each expanded group.
-            DankFlickable {
+            // bounded DListView inside each expanded group.
+            DFlickable {
                 id: groupsViewport
                 width: parent.width
                 height: root.groupsViewportHeight
@@ -583,7 +584,7 @@ PluginComponent {
                                     anchors.leftMargin: Theme.spacingM
                                     anchors.verticalCenter: parent.verticalCenter
 
-                                    DankIcon {
+                                    DIcon {
                                         anchors.centerIn: parent
                                         name: "route"
                                         size: Theme.iconSize
@@ -601,7 +602,7 @@ PluginComponent {
                                     y: Theme.spacingM
                                     elide: Text.ElideRight
                                 }
-                                DankIcon {
+                                DIcon {
                                     id: groupExpandIcon
                                     name: groupCard.expanded ? "expand_less" : "expand_more"
                                     size: 18
@@ -681,7 +682,7 @@ PluginComponent {
                                 opacity: 0.35
                             }
 
-                            DankListView {
+                            DListView {
                                 id: choicesList
                                 x: Theme.spacingS
                                 y: root.groupBaseHeight + root.listSeparatorHeight
